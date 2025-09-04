@@ -1,0 +1,7 @@
+{
+    "applicationName": "TestApplication555",
+    "entryPoint": "test-application555-landing",
+    "componentsDirPath": "web-components",
+    "repository": "https://github.com/AssistOS-apps/TestApplication555.git",
+    "theme": "default-theme"
+}
